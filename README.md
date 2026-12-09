@@ -66,7 +66,7 @@
 
 Glama is an all-in-one AI workspace combining an MCP server marketplace and registry, a managed MCP gateway, one-click MCP server hosting, an OpenAI-compatible LLM gateway routing 90+ models across OpenAI, Anthropic, Google, DeepSeek, Mistral, xAI and other providers, and Glama Chat with built-in projects, memory, web tools, and automations. The Glama MCP Registry indexes 23,000+ MCP servers, 4,000+ managed connectors, and 169,000+ tools across 86 categories, and Glama positions itself as a superset of the official MCP Registry, with maintainer verification, continuous rebuilds, and capability-level quality scoring. The Glama MCP Gateway fronts every hosted, remote, or custom MCP server behind a per-user endpoint with full JSON-RPC logging, per-tool access control, managed OAuth 2.1, and audit log export. The Glama AI Gateway is OpenAI-compatible at `https://gateway.glama.ai/v1` and provides prompt caching, load balancing, fallbacks, reasoning effort levels, web search and fetch tools, real-time cost analytics, and consolidated billing with no markup.
 
-**Areas:** Artificial Intelligence · MCP · LLM Gateway · MCP Gateway · MCP Marketplace · AI Workspace · Multi-Provider · Authentication · Observability
+**Areas:** Artificial Intelligence · MCP · LLM Gateway · MCP Gateway · MCP Marketplace · AI Workspace · Multi-Provider · OAuth · Observability · Authentication
 
 ## Glama on APIs.io
 
@@ -86,11 +86,18 @@ Everything profiled for Glama is published on APIs.io rather than in this reposi
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Glama Ai Domain Security](https://apis.io/security/glama-ai/glama-ai-domain-security/)
+- [Glama Authentication](https://apis.io/security/glama-ai/glama-ai-authentication/)
+- [Glama Domain Security](https://apis.io/security/glama-ai/glama-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Glama Plans Pricing](https://apis.io/plans/glama-ai/glama-ai-plans-pricing/)
 
 ## Where to find this API
 
@@ -99,6 +106,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.glama.ai/)
 - [Documentation](https://glama.ai/mcp/faq)
 - [Getting started](https://glama.ai/mcp/faq)
+- [API reference](https://glama.ai/mcp/reference)
 - [Pricing](https://glama.ai/pricing)
 - [Support](https://glama.ai/support)
 - [Changelog](https://glama.ai/release-notes)
@@ -110,18 +118,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 29.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 44.7 |
+| Operational transparency | 47.6 |
 | Developer ergonomics | 45.2 |
-| Access clarity | 44.7 |
+| Access clarity | 51.1 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 19.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -129,7 +137,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | — |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
@@ -137,13 +145,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 

@@ -72,7 +72,7 @@ Glama is an all-in-one AI workspace combining an MCP server marketplace and regi
 
 Everything profiled for Glama is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/glama-ai/](https://apis.io/providers/glama-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (7)
+### APIs (8)
 
 - [Glama AI Gateway](https://apis.io/apis/glama-ai/glama-ai-gateway/) — OpenAI-compatible LLM gateway exposing 90+ models from OpenAI, Anthropic, Google, DeepSeek, Mistral, xAI, Moonshot, Alibaba (Qwen), Cohere, and Perplexity…
 - [Glama MCP Gateway](https://apis.io/apis/glama-ai/glama-mcp-gateway/) — Reverse-proxy MCP gateway that fronts hosted, remote, and custom MCP servers under a per-user endpoint of the form…
@@ -81,10 +81,34 @@ Everything profiled for Glama is published on APIs.io rather than in this reposi
 - [Glama MCP Inspector](https://apis.io/apis/glama-ai/glama-mcp-inspector/) — Browser-based MCP debugger that spins up an ephemeral sandbox from a server URL. Lets developers exercise tools with structured inputs, view raw JSON-RPC…
 - [Glama Chat and Playground](https://apis.io/apis/glama-ai/glama-chat/) — All-in-one AI workspace that chats with any MCP server the user owns, routed through the Glama Gateway so every tool call is visible and controllable.…
 - [Glama Automations](https://apis.io/apis/glama-ai/glama-automations/) — Workflow automation primitive on the Glama platform. Composes MCP servers, the AI gateway, and Glama Chat into scheduled or event-triggered jobs (e.g.,…
+- [Glama API](https://apis.io/apis/glama-ai/glama-ai-api/) — Glama API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-09); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV1ConnectorsNamespaceSlugResponse](https://apis.io/schemas/glama-ai/glama-ai-get-v1-connectors-namespace-slug-response/)
+- [GetV1ConnectorsResponse](https://apis.io/schemas/glama-ai/glama-ai-get-v1-connectors-response/)
+- [GetV1ServersIdResponse](https://apis.io/schemas/glama-ai/glama-ai-get-v1-servers-id-response/)
+- [GetV1ServersResponse](https://apis.io/schemas/glama-ai/glama-ai-get-v1-servers-response/)
+- [PostV1TelemetryUsageRequest](https://apis.io/schemas/glama-ai/glama-ai-post-v1-telemetry-usage-request/)
+- [PostV1TelemetryUsageResponse](https://apis.io/schemas/glama-ai/glama-ai-post-v1-telemetry-usage-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Glama Ai Context](https://apis.io/jsonld/glama-ai/glama-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Glama API Rules](https://apis.io/rules/glama-ai/glama-ai-rules/)
 
 #### Security (2)
 
